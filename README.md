@@ -1,6 +1,6 @@
 # 🏢 Big 4 Indian IT Companies — Enterprise Analytics (Power BI)
 
-An end-to-end enterprise analytics project evaluating **workforce strength, project performance, client distribution, revenue, and profitability** across four major Indian IT companies (**TCS, Infosys, Wipro, and HCLTech**). Built using **Power Query** for data cleaning and relational modeling, and **Microsoft Power BI (DAX)** for a **5-page interactive executive dashboard** with Row-Level Security (RLS)[cite: 2, 3, 4, 8].
+An end-to-end enterprise analytics project evaluating **workforce strength, project performance, client distribution, revenue, and profitability** across four major Indian IT companies (**TCS, Infosys, Wipro, and HCLTech**). Built using **Power Query** for data cleaning and relational modeling, and **Microsoft Power BI (DAX)** for a **5-page interactive executive dashboard** with Row-Level Security (RLS)
 
 ---
 
